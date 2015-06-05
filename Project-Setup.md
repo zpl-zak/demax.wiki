@@ -1,11 +1,11 @@
 * Project setup *
 This guide describes how to setup development environment and create bootstrap scene.
 
-** Prerequesities **
+## Prerequesities ##
 * Visual Studio 2013 and higher
 * GPU with OpenGL 3.3 support. (I strongly advise to update your drivers!)
 
-** Steps **
+## Steps ##
 * 1. Clone/Fork your copy of the engine.
 * 2. Open Demax.sln solution file.
 * 3. Compile whole solution.
