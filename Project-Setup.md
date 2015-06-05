@@ -1,4 +1,4 @@
-* Project setup *
+# Project setup #
 This guide describes how to setup development environment and create bootstrap scene.
 
 ## Prerequesities ##
